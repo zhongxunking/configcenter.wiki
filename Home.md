@@ -31,3 +31,15 @@ configcenter具备以下特点支持你选择它。
 1. **部署简单**--configcenter只依赖MySQL和Redis，部署时只需一个jar包+MySQL+Redis。
 1. **配置治理**--configcenter具有完善权限管理并且支持标记敏感配置，让你可以把非敏感配置放权给开发人员，让他们自助的管理配置，提高工作效率。
 1. **配置共享**--configcenter支持应用、环境两个纬度的继承关系（配置共享），让你可以去设计你的配置，让它变得优雅易管理。从开发的角度来看，就像从面向过程开发迈入面向对象开发一样。
+
+# 3. 文档
+* 设计<br/>
+&ensp;&ensp;[整体设计](https://github.com/zhongxunking/configcenter/wiki/%E6%95%B4%E4%BD%93%E8%AE%BE%E8%AE%A1)
+* 部署<br/>
+&ensp;&ensp;[部署服务端](https://github.com/zhongxunking/configcenter/wiki/%E9%83%A8%E7%BD%B2%E6%9C%8D%E5%8A%A1%E7%AB%AF)
+* 使用<br/>
+&ensp;&ensp;[管理配置](https://github.com/zhongxunking/configcenter/wiki/%E7%AE%A1%E7%90%86%E9%85%8D%E7%BD%AE)
+* 开发<br/>
+&ensp;&ensp;[集成Java客户端](https://github.com/zhongxunking/configcenter/wiki/%E9%9B%86%E6%88%90Java%E5%AE%A2%E6%88%B7%E7%AB%AF)<br/>
+&ensp;&ensp;[服务端OpenAPI](https://github.com/zhongxunking/configcenter/wiki/%E6%9C%8D%E5%8A%A1%E7%AB%AFOpenAPI)
+
