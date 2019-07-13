@@ -3,7 +3,7 @@
 
 提供两种集成方式：
 * 直接集成客户端（非spring-boot应用）
-* 通过starter集成客户端（spring-boot应用）
+* 通过Starter集成客户端（spring-boot应用）
 
 # 1. 直接集成客户端
 客户端提供最核心也是最原子的能力。
@@ -22,7 +22,7 @@
 ConfigsContext configsContext = new ConfigsContext(
         "customer",                 // 主体应用id
         "dev",                      // 环境id
-        "http://192.168.0.1:6220",    // 服务端地址
+        "http://192.168.0.1:6220",  // 服务端地址
         "/var/apps/configcenter");  // 缓存文件夹路径
 
 // 获取会员系统的配置
@@ -44,7 +44,7 @@ customerConfig.getListeners().addListener(new org.antframework.configcenter.clie
         }
     }
 });
-// 开启监听服务端的配置
+// 开启接收服务端推送的配置变更通知
 configsContext.listenServer();
 
 // 系统正常运行...
@@ -53,11 +53,11 @@ configsContext.listenServer();
 configsContext.close();
 ```
 
-# 2. 通过starter集成客户端
-starter本质上还是依赖于上面介绍的客户端的能力，只不过根据spring-boot场景提供了更优雅的集成方式，也提供了更便捷的功能（可自动刷新@Value占位符和@ConfigurationProperties配置类）。
-> 注意：本starter既支持SpringBoot2.x，也支持SpringBoot1.x
+# 2. 通过Starter集成客户端
+Starter本质上还是依赖于上面介绍的客户端的能力，只不过根据SpringBoot场景提供了更优雅的集成方式，也提供了更便捷的功能（可自动刷新@Value占位符和@ConfigurationProperties配置类）。
+> 注意：本Starter既支持SpringBoot2.x，也支持SpringBoot1.x
 
-### 2.1 引入starter依赖
+### 2.1 引入Starter依赖
 - SpringBoot2.x应用引入：
 ```xml
 <dependency>
@@ -85,7 +85,7 @@ starter本质上还是依赖于上面介绍的客户端的能力，只不过根�
     <version>5.3.6.Final</version>
 </dependency>
 ```
-### 2.2 配置starter
+### 2.2 配置Starter
 在应用的配置文件application.properties或application-xxx.properties中配置：
 ```properties
 # 必填：应用id（配置key：spring.application.name或者configcenter.app-id）
@@ -114,7 +114,7 @@ ant.env.refresh-properties.refreshable-classes=com.demo.AProperties,com.demo.BPr
 ### 2.3 获取配置
 可以通过Spring的@Value注解、Environment.getProperty(java.lang.String)获取配置，而不用直接使用客户端。也可以通过ConfigsContexts.getConfig(java.lang.String)获取配置。
 ```java
-// 通过@Value获取配置（配置变更后，自动刷新redisHost字段）
+// 通过@Value获取配置（配置变更后，会自动刷新redisHost字段）
 @Value("redis.host")
 private String redisHost;
 @Autowired
@@ -158,7 +158,7 @@ public class AProperties {
 @ConfigListener
 public class MyConfigListener {
     // 监听所有配置
-    @ListenConfigChanged(prefix = "")
+    @ListenConfigChanged
     public void listenAll(List<org.antframework.boot.env.listener.ChangedProperty> changedProperties) {
         // TODO 具体业务代码
     }
