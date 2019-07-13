@@ -16,7 +16,7 @@
 > 普通管理员账号：normal 密码：123
 <img src="https://note.youdao.com/yws/api/personal/file/WEB6292d40805cc0f62dde1b346a508d68d?method=download&shareKey=4cacc6700a80db6c3d43e0f4c935d1ca" width=500 />
 
-# 特点
+# 特性
 configcenter具备统一的管理配置能力、配置发布回滚能力、配置更新秒级推送能力、客户端配置缓存能力、对敏感配置设置访问权限能力、管理员权限管理能力。
 * 统一的管理配置能力：提供配置管理页面，可管理不同应用在不同环境中的配置。
 * 配置发布回滚能力：配置可一按照版本进行发布回滚。
