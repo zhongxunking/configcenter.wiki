@@ -48,4 +48,4 @@ configcenter具备以下特点支持你选择它。
 <img src="https://note.youdao.com/yws/api/personal/file/WEBbca9e0a9a6e1ea2d9ab9def1cc90f839?method=download&shareKey=00e90849ae0d3b5cb8ed7dd12bc6842e" width=200 />
 
 # 4. Who is using
-欢迎在这里进行等级，仅供其他用户参考。
+欢迎使用configcenter的组织在[这里](https://github.com/zhongxunking/configcenter/issues/3)进行登记（仅供其他用户参考）。
