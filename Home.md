@@ -1,7 +1,7 @@
 # 简介
 配置中心现在基本上是大型互联网公司的标配，用于管理公司各个系统繁杂的配置，降低配置维护成本。
 configcenter是一款操作简单、维护成本低的配置中心。独特的配置共享设计，极大简化你的配置管理。提供配置发布回滚能力、配置更新秒级推送能力、客户端配置缓存能力、对敏感配置设置访问权限能力。
-[](https://note.youdao.com/yws/api/personal/file/WEB6292d40805cc0f62dde1b346a508d68d?method=download&shareKey=4cacc6700a80db6c3d43e0f4c935d1ca)
+![](https://note.youdao.com/yws/api/personal/file/WEB6292d40805cc0f62dde1b346a508d68d?method=download&shareKey=4cacc6700a80db6c3d43e0f4c935d1ca)
 # 1. Why configcenter
 configcenter具备以下特点支持你选择它。
 1. 简约。configcenter从架构设计、服务端设计、客户端设计、数据库设计到页面设计，都遵从这个原则。
