@@ -3,10 +3,8 @@
 > 配置中心现在基本上是大型互联网公司的标配，用于管理公司各个系统繁杂的配置，降低配置维护成本。configcenter是一款操作简单、维护成本低的配置中心。提供了统一的管理配置能力、配置发布回滚能力、配置更新秒级推送能力、客户端配置缓存能力、对敏感配置设置访问权限能力、管理员权限管理能力。
 
 2. 环境要求
-> - 服务端：jdk1.8
+> - 服务端：jdk1.8、MySQL、Redis
 > - 客户端：jdk1.8
-> - MySQL
-> - Redis
 
 > 注意：本系统已经上传到[maven中央库](http://search.maven.org/#search%7Cga%7C1%7Corg.antframework.configcenter)
 
