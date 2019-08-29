@@ -183,7 +183,7 @@ public class MyConfigListener {
 @ConfigListener(appId = "account")
 public class MyConfigListener {
     // 监听所有配置
-    @ListenConfigChanged(prefix = "")
+    @ListenConfigChanged
     public void listenAll(List<org.antframework.boot.env.listener.ChangedProperty> changedProperties) {
         // TODO 具体业务代码
     }
