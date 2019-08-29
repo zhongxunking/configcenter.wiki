@@ -16,7 +16,7 @@
 </dependency>
 ```
 ### 1.2 使用客户端
-客户端就是Java类，直接new就可以，只是需要传给它相应参数。一个应用可以创建多个客户端，每个客户端之间互不影响。
+客户端就是Java类，直接new就可以，只是需要传给它相应参数。可以同时创建多个客户端，每个客户端之间互不影响。
 ```java
 // 创建客户端
 ConfigsContext configsContext = new ConfigsContext(
