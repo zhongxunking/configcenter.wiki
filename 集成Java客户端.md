@@ -12,7 +12,7 @@
 <dependency>
   <groupId>org.antframework.configcenter</groupId>
   <artifactId>configcenter-client</artifactId>
-  <version>1.5.5.RELEASE</version>
+  <version>1.6.0.RELEASE</version>
 </dependency>
 ```
 ### 1.2 使用客户端
@@ -63,7 +63,7 @@ Starter本质上还是依赖于上面介绍的客户端的能力，只不过根�
 <dependency>
   <groupId>org.antframework.configcenter</groupId>
   <artifactId>configcenter-spring-boot-starter</artifactId>
-  <version>1.5.5.RELEASE</version>
+  <version>1.6.0.RELEASE</version>
 </dependency>
 ```
 - SpringBoot1.x应用引入：
@@ -71,7 +71,7 @@ Starter本质上还是依赖于上面介绍的客户端的能力，只不过根�
 <dependency>
     <groupId>org.antframework.configcenter</groupId>
     <artifactId>configcenter-spring-boot-starter</artifactId>
-    <version>1.5.5.RELEASE</version>
+    <version>1.6.0.RELEASE</version>
     <exclusions>
         <exclusion>
             <groupId>org.hibernate.validator</groupId>
@@ -95,7 +95,9 @@ spring.profiles.active=dev
 # 必填：configcenter服务端的地址
 configcenter.server-url=http://192.168.0.1:6220
 
-# 选填：缓存目录（默认为：/var/apps/${应用id}/configcenter）
+# 选填：目标（用于标记客户端，默认为客户端所在主机的IP地址）
+configcenter.target=127.0.0.1
+# 选填：缓存目录（"false"表示关闭缓存功能，默认为：/var/apps/${应用id}/configcenter）
 configcenter.home=/tmp/configcenter
 # 选填：是否开启定期同步服务端的配置（默认为开启）
 configcenter.auto-refresh-configs.enable=true
