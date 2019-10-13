@@ -97,7 +97,7 @@ spring.profiles.active=dev
 configcenter.server-url=http://192.168.0.1:6220
 
 # 选填：目标（用于标记客户端，默认为客户端所在主机的IP地址）
-configcenter.target=127.0.0.1
+configcenter.target=192.168.0.1
 # 选填：缓存目录（"false"表示关闭缓存功能，默认为：/var/apps/${应用id}/configcenter）
 configcenter.home=/tmp/configcenter
 # 选填：是否开启定期同步服务端的配置（默认为开启）
