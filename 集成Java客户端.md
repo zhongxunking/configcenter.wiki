@@ -12,7 +12,7 @@
 <dependency>
   <groupId>org.antframework.configcenter</groupId>
   <artifactId>configcenter-client</artifactId>
-  <version>1.6.0.RELEASE</version>
+  <version>1.6.1.RELEASE</version>
 </dependency>
 ```
 ### 1.2 使用客户端
@@ -64,7 +64,7 @@ Starter本质上还是依赖于上面介绍的客户端的能力，只不过根�
 <dependency>
   <groupId>org.antframework.configcenter</groupId>
   <artifactId>configcenter-spring-boot-starter</artifactId>
-  <version>1.6.0.RELEASE</version>
+  <version>1.6.1.RELEASE</version>
 </dependency>
 ```
 - SpringBoot1.x应用引入：
@@ -72,7 +72,7 @@ Starter本质上还是依赖于上面介绍的客户端的能力，只不过根�
 <dependency>
     <groupId>org.antframework.configcenter</groupId>
     <artifactId>configcenter-spring-boot-starter</artifactId>
-    <version>1.6.0.RELEASE</version>
+    <version>1.6.1.RELEASE</version>
     <exclusions>
         <exclusion>
             <groupId>org.hibernate.validator</groupId>
@@ -118,8 +118,6 @@ ant.env.refresh-properties.enable=true
 ant.env.refresh-properties.refreshable-classes=com.demo.AProperties,com.demo.BProperties
 ```
 > 为了启动报错能够输出日志，默认情况本starter启动顺序在日志之后，弊端就是在configcenter配置的日志相关的配置不会生效（因为日志已经启动好了）。如果希望日志相关配置生效，可通过在启动命令中指定本starter的启动优先级高于日志：-Dconfigcenter.init-order=-2147483633
-
-
 
 ### 2.3 获取配置
 可以通过Spring的@Value注解、Environment.getProperty(java.lang.String)获取配置，而不用直接使用客户端。也可以通过ConfigsContexts.getConfig(java.lang.String)获取配置。
