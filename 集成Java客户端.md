@@ -96,6 +96,9 @@ spring.profiles.active=dev
 # 必填：configcenter服务端的地址
 configcenter.server-url=http://192.168.0.1:6220
 
+# 选填：是否启用configcenter（默认启用）
+configcenter.enable=true
+
 # 选填：目标（用于标记客户端，默认为客户端所在主机的IP地址）
 configcenter.target=192.168.0.1
 # 选填：缓存目录（"false"表示关闭缓存功能，默认为：/var/apps/${应用id}/configcenter）
@@ -114,6 +117,10 @@ ant.env.refresh-properties.enable=true
 # 选填：指定需自动刷新的@ConfigurationProperties配置类的全名（如果在配置类上已经打上@Refreshable注解，则可以不用在此配置，也会支持自动刷新）
 ant.env.refresh-properties.refreshable-classes=com.demo.AProperties,com.demo.BProperties
 ```
+> 为了启动报错能够输出日志，默认情况本starter启动顺序在日志之后，弊端就是在configcenter配置的日志相关的配置不会生效（因为日志已经启动好了）。如果希望日志相关配置生效，可通过在启动命令中指定本starter的启动优先级高于日志：-Dconfigcenter.init-order=-2147483633
+
+
+
 ### 2.3 获取配置
 可以通过Spring的@Value注解、Environment.getProperty(java.lang.String)获取配置，而不用直接使用客户端。也可以通过ConfigsContexts.getConfig(java.lang.String)获取配置。
 ```java
