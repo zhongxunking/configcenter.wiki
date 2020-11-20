@@ -123,7 +123,7 @@ ant.env.refresh-properties.refreshable-classes=com.demo.AProperties,com.demo.BPr
 可以通过Spring的@Value注解、Environment.getProperty(java.lang.String)获取配置，而不用直接使用客户端。也可以通过ConfigsContexts.getConfig(java.lang.String)获取配置。
 ```java
 // 通过@Value获取配置（配置变更后，会自动刷新redisHost字段）
-@Value("redis.host")
+@Value("${redis.host}")
 private String redisHost;
 @Autowired
 private Environment environment;
