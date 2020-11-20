@@ -141,11 +141,11 @@ public void doBiz() {
 - 自动刷新@Value占位符
 ```java
 // 配置变更后，自动刷新redisHost字段
-@Value("redis.host")
+@Value("${redis.host}")
 private String redisHost;
 
 // 配置变更后，自动重新调用setPort方法
-@Value("redis.port")  
+@Value("${redis.port}")  
 public void setPort(int port){
 }
 ```
