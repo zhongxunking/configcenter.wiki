@@ -114,7 +114,7 @@ configcenter.prior-to=random
 ant.env.refresh-placeholders.enable=true
 # 选填：是否开启自动刷新@ConfigurationProperties配置类（默认为开启）
 ant.env.refresh-properties.enable=true
-# 选填：指定需自动刷新的@ConfigurationProperties配置类的全名，存在多个则使用“,”相隔（如果在配置类上已经打上@Refreshable注解，则可以不用在此配置，也会支持自动刷新）
+# 选填：指定需自动刷新的@ConfigurationProperties配置类的全名，如果存在多个配置类则使用“,”相隔（如果在配置类上已经打上@Refreshable注解，则可以不用在此配置，也会支持自动刷新）
 ant.env.refresh-properties.refreshable-classes=com.demo.AProperties,com.demo.BProperties
 ```
 > 为了启动报错能够输出日志，默认情况本starter启动顺序在日志之后，弊端就是在configcenter配置的日志相关的配置不会生效（因为日志已经启动好了）。如果希望日志相关配置生效，可通过在启动命令中指定本starter的启动优先级高于日志：-Dconfigcenter.init-order=-2147483633
