@@ -59,7 +59,7 @@ Starter本质上还是依赖于上面介绍的客户端的能力，只不过根�
 > 注意：本Starter既支持SpringBoot v2.x，也支持SpringBoot v1.x
 
 ### 2.1 引入Starter依赖
-- SpringBoot2.x应用引入：
+- SpringBoot v2.x应用引入：
 ```xml
 <dependency>
   <groupId>org.antframework.configcenter</groupId>
@@ -67,7 +67,7 @@ Starter本质上还是依赖于上面介绍的客户端的能力，只不过根�
   <version>1.6.2</version>
 </dependency>
 ```
-- SpringBoot1.x应用引入：
+- SpringBoot v1.x应用引入：
 ```xml
 <dependency>
     <groupId>org.antframework.configcenter</groupId>
