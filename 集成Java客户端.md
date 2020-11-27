@@ -56,7 +56,7 @@ configsContext.close();
 
 # 2. 通过Starter集成客户端
 Starter本质上还是依赖于上面介绍的客户端的能力，只不过根据SpringBoot场景提供了更优雅的集成方式，也提供了更便捷的功能（可自动刷新@Value占位符和@ConfigurationProperties配置类）。
-> 注意：本Starter既支持SpringBoot2.x，也支持SpringBoot1.x
+> 注意：本Starter既支持SpringBoot v2.x，也支持SpringBoot v1.x
 
 ### 2.1 引入Starter依赖
 - SpringBoot2.x应用引入：
