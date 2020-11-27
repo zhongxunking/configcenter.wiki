@@ -152,7 +152,7 @@ public void setPort(int port){
 - 自动刷新@ConfigurationProperties配置类
 ```java
 @ConfigurationProperties("myDemo")
-@Refreshable  // 配置变更后，自动刷新（如果没有打上@Refreshable注解，则需要通过“ant.env.refresh-properties.refreshable-classes=com.demo.AProperties”指定本配置类需要被自动刷新）
+@Refreshable  // 配置变更后，自动刷新（如果没有打上@Refreshable注解，则需要通过配置“ant.env.refresh-properties.refreshable-classes=com.demo.AProperties”指定本配置类需要被自动刷新）
 public class AProperties {
     private String key1;
     private int key2;
