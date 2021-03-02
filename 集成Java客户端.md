@@ -24,7 +24,7 @@ ConfigsContext configsContext = new ConfigsContext(
         "dev",                      // 环境id
         null,                       // 目标（用于标记客户端，可以为null）
         "http://192.168.0.1:6220",  // 服务端地址
-        "/var/apps/configcenter");  // 缓存文件夹路径
+        "/var/apps/configcenter");  // 缓存文件夹路径（null表示不缓存文件）
 
 // 获取会员系统的配置
 Config customerConfig = configsContext.getConfig("customer");
