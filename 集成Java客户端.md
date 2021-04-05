@@ -12,7 +12,7 @@
 <dependency>
   <groupId>org.antframework.configcenter</groupId>
   <artifactId>configcenter-client</artifactId>
-  <version>1.6.2</version>
+  <version>1.7.0</version>
 </dependency>
 ```
 ### 1.2 使用客户端
@@ -66,7 +66,7 @@ Starter本质上还是依赖于上面介绍的客户端的能力，只不过根�
 <dependency>
   <groupId>org.antframework.configcenter</groupId>
   <artifactId>configcenter-spring-boot-starter</artifactId>
-  <version>1.6.2</version>
+  <version>1.7.0</version>
 </dependency>
 ```
 - SpringBoot v1.x应用引入：
@@ -98,7 +98,7 @@ spring.profiles.active=dev
 # 必填：configcenter服务端的地址
 configcenter.server-url=http://192.168.0.1:6220
 
-# 当configcenter服务端开启了客户端验权功能，则以下两个参数必填；否则选填（如果要填就必须填对）
+# 当configcenter服务端开启了客户端验权功能（防止生产环境配置泄漏风险），则以下两个参数必填；否则选填（如果要填就必须填对）
 # 管理员id（默认不使用管理员签名）
 configcenter.manager-id=
 # 管理员密钥（默认不使用管理员签名）
