@@ -128,7 +128,7 @@ ant.env.refresh-properties.refreshable-classes=com.demo.AProperties,com.demo.BPr
 > 为了启动报错能够输出日志，默认情况本starter启动顺序在日志之后，弊端就是在configcenter配置的日志相关的配置不会生效（因为日志已经启动好了）。如果希望日志相关配置生效，可通过在启动命令中指定本starter的启动优先级高于日志：-Dconfigcenter.init-order=-2147483633
 
 ### 2.3 获取配置
-可以通过Spring的@Value注解、Environment.getProperty(java.lang.String)获取配置，而不用直接使用客户端。也可以通过ConfigsContexts.getConfig(java.lang.String)获取配置。
+可以通过Spring的@Value注解、Environment.getProperty(java.lang.String)获取配置，而不用直接使用客户端。也可以通过ConfigContexts.getConfig(java.lang.String)获取配置。
 ```java
 // 通过@Value获取配置（配置变更后，会自动刷新redisHost字段）
 @Value("${redis.host}")
@@ -139,13 +139,13 @@ private Environment environment;
 public void doBiz() {
     // 通过environment获取配置
     String redisHostFromEnvironment = environment.getProperty("redis.host");
-    // 通过ConfigsContexts.getConfig(java.lang.String)获取配置
-    Config config = ConfigsContexts.getConfig("customer");
+    // 通过ConfigContexts.getConfig(java.lang.String)获取配置
+    Config config = ConfigContexts.getConfig("customer");
     String redisHostFromConfig = config.getProperties().getProperty("redis.host");
 }
 ```
 ### 2.4 自动刷新配置
-当配置变更后，可以通过environment.getProperty(java.lang.String)和ConfigsContexts.getConfig(java.lang.String)获取到最新配置。同时默认情况下，也会自动刷新对应的@Value占位符和开启了刷新功能的@ConfigurationProperties配置类。
+当配置变更后，可以通过environment.getProperty(java.lang.String)和ConfigContexts.getConfig(java.lang.String)获取到最新配置。同时默认情况下，也会自动刷新对应的@Value占位符和开启了刷新功能的@ConfigurationProperties配置类。
 - 自动刷新@Value占位符
 ```java
 // 配置变更后，自动刷新redisHost字段
