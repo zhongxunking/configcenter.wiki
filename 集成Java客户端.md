@@ -98,14 +98,14 @@ spring.profiles.active=dev
 # 必填：configcenter服务端的地址
 configcenter.server-url=http://192.168.0.1:6220
 
-# 选填：是否启用configcenter（默认启用）
-configcenter.enable=true
-
-# 当configcenter服务端开启了客户端验权功能，则以下两个参数必填；否则选填
+# 当configcenter服务端开启了客户端验权功能，则以下两个参数必填；否则选填（如果要填就必须填对）
 # 管理员id（默认不使用管理员签名）
 configcenter.manager-id=
 # 管理员密钥（默认不使用管理员签名）
 configcenter.secret-key=
+
+# 选填：是否启用configcenter（默认启用）
+configcenter.enable=true
 
 # 选填：目标（用于标记客户端，默认为客户端所在主机的IP地址）
 configcenter.target=192.168.0.1
