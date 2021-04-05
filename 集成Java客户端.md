@@ -101,6 +101,12 @@ configcenter.server-url=http://192.168.0.1:6220
 # 选填：是否启用configcenter（默认启用）
 configcenter.enable=true
 
+# 当服务端开启了客户端验权功能，则以下两个参数必填
+# 选填：管理员id（默认不使用管理员签名）
+configcenter.manager-id=
+# 选填：管理员密钥（默认不使用管理员签名）
+configcenter.secret-key=
+
 # 选填：目标（用于标记客户端，默认为客户端所在主机的IP地址）
 configcenter.target=192.168.0.1
 # 选填：缓存目录（"false"表示关闭缓存文件功能，默认为：/var/apps/${应用id}/configcenter）
