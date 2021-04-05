@@ -19,22 +19,24 @@
 客户端就是Java类，直接new就可以，只是需要传给它相应参数。可以同时创建多个客户端，每个客户端之间互不影响。
 ```java
 // 创建客户端
-ConfigsContext configsContext = new ConfigsContext(
-        "customer",                 // 主体应用id
-        "dev",                      // 环境id
-        null,                       // 目标（用于标记客户端，可以为null）
-        "http://192.168.0.1:6220",  // 服务端地址
-        "/var/apps/configcenter");  // 缓存文件夹路径（null表示不缓存文件）
+ConfigContext configContext = new ConfigContext(
+         "customer",                  // 主体应用id（必填）
+         "dev",                       // 环境id（必填）
+         null,                        // 目标（选填：用于标记客户端，实现配置的灰度发布，可以为null）
+         "http://localhost:6220",     // 服务端地址（必填）
+         "/var/apps/configcenter",    // 工作目录（选填：用于存放缓存文件。null表示不使用缓存文件（既不读取缓存文件中的配置，也不写配置到缓存文件））
+         null,                        // 管理员id（选填：null表示不使用管理员签名）
+         null);                       // 管理员密钥（选填：null表示不使用管理员签名）
 
 // 获取会员系统的配置
-Config customerConfig = configsContext.getConfig("customer");
+Config customerConfig = configContext.getConfig("customer");
 // 现在就可以获取会员系统的所有配置项了（下面获取redis地址配置）
 String redisHost = customerConfig.getProperties().getProperty("redis.host");
 
 // 不仅可以获取会员系统的配置，还可以获取其他应用的配置，不过只能获取其他应用的公开配置，
 // 因为当前主体应用为会员系统，现在是以会员系统为视角获取其他应用的配置
 // 下面是获取账务系统的公开配置
-Config accountConfig = configsContext.getConfig("account");
+Config accountConfig = configContext.getConfig("account");
 
 // 还可以注册配置变更监听器
 customerConfig.getListeners().addListener(new org.antframework.configcenter.client.ConfigListener() {
@@ -46,12 +48,12 @@ customerConfig.getListeners().addListener(new org.antframework.configcenter.clie
     }
 });
 // 开启接收服务端推送的配置变更通知
-configsContext.listenServer();
+configContext.listenServer();
 
 // 系统正常运行...
 
 // 当系统运行结束时，需关闭客户端释放相关资源
-configsContext.close();
+configContext.close();
 ```
 
 # 2. 通过Starter集成客户端
