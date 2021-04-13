@@ -1,5 +1,6 @@
 # 简介
 客户端用于协助应用获取配置，需要Java8及以上。
+> 注意：Java客户端已经上传到[maven中央库](http://search.maven.org/#search%7Cga%7C1%7Corg.antframework.configcenter)，引入依赖即可使用。
 
 提供两种集成方式：
 * 直接集成客户端（非spring-boot应用）
