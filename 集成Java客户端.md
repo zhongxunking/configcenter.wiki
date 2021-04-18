@@ -13,7 +13,7 @@
 <dependency>
   <groupId>org.antframework.configcenter</groupId>
   <artifactId>configcenter-client</artifactId>
-  <version>1.7.0</version>
+  <version>1.7.1</version>
 </dependency>
 ```
 ### 1.2 使用客户端
@@ -67,7 +67,7 @@ Starter本质上还是依赖于上面介绍的客户端的能力，只不过根�
 <dependency>
   <groupId>org.antframework.configcenter</groupId>
   <artifactId>configcenter-spring-boot-starter</artifactId>
-  <version>1.7.0</version>
+  <version>1.7.1</version>
 </dependency>
 ```
 - SpringBoot v1.x应用引入：
@@ -75,7 +75,7 @@ Starter本质上还是依赖于上面介绍的客户端的能力，只不过根�
 <dependency>
     <groupId>org.antframework.configcenter</groupId>
     <artifactId>configcenter-spring-boot-starter</artifactId>
-    <version>1.7.0</version>
+    <version>1.7.1</version>
     <exclusions>
         <exclusion>
             <groupId>org.hibernate.validator</groupId>
