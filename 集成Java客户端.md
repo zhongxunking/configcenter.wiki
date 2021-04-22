@@ -108,7 +108,7 @@ configcenter.secret-key=
 # 选填：是否启用configcenter（默认启用）
 configcenter.enable=true
 
-# 选填：目标（用于标记客户端，默认为客户端所在主机的IP地址）
+# 选填：目标（用于标记客户端，实现配置的灰度发布，默认为客户端所在主机的IP地址）
 configcenter.target=192.168.0.1
 # 选填：缓存目录（"false"表示关闭缓存文件功能，默认为：/var/apps/${应用id}/configcenter）
 configcenter.home=/tmp/configcenter
