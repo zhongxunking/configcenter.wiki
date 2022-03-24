@@ -24,7 +24,7 @@ ConfigContext configContext = new ConfigContext(
          "customer",                  // 主体应用id（必填）
          "dev",                       // 环境id（必填）
          null,                        // 目标（选填：用于标记客户端，实现配置的灰度发布，可以为null）
-         "http://localhost:6220",     // 服务端地址（必填）
+         "http://47.108.55.170:6220",     // 服务端地址（必填）(地址格式为http://{IP}:6220，这里使用演示环境的服务端地址，可以直接运行)
          "/var/apps/configcenter",    // 工作目录（选填：用于存放缓存文件。null表示不使用缓存文件（既不读取缓存文件中的配置，也不写配置到缓存文件））
          null,                        // 管理员id（选填：null表示不使用管理员签名）
          null);                       // 管理员密钥（选填：null表示不使用管理员签名）
@@ -96,8 +96,8 @@ Starter本质上还是依赖于上面介绍的客户端的能力，只不过根�
 spring.application.name=customer
 # 必填：环境id（配置key：spring.profiles.active或者configcenter.profile-id）
 spring.profiles.active=dev
-# 必填：configcenter服务端的地址
-configcenter.server-url=http://192.168.0.1:6220
+# 必填：configcenter服务端的地址(地址格式为http://{IP}:6220，这里使用演示环境的服务端地址，可以直接运行)
+configcenter.server-url=http://47.108.55.170:6220
 
 # 当configcenter服务端开启了客户端验权功能（防止生产环境配置泄漏风险），则以下两个参数必填；否则选填（如果要填就必须填对）
 # 管理员id（默认不使用管理员签名）
